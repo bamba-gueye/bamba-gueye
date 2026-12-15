@@ -25,11 +25,11 @@
 
 | Projet | Description | Technologies |
 |---|---|---|
-| **Robot résolveur de labyrinthe** | Robot autonome : châssis 3D, carte électronique conçue sous Proteus, câblage et programmation STM32 | STM32 · Proteus · Tinkercad |
-| **Robot suiveur de ligne** | Intégration des composants, câblage, programmation STM32 et simulation Proteus | STM32 · Proteus |
-| **Supervision industrielle (MQTT / API REST)** | Remontée de données et d'alarmes, échanges entre machines, au service d'une gestion technique centralisée | MQTT · API REST · JavaScript · SQL/MySQL |
-| **Écran IHM de mesures** | Prise de mesures et calculs, enregistrement en base de données | IHM · SQL/MySQL |
-| **Puissance 4 & Bataille navale** | Jeux développés en C dans le cadre de ma formation | C |
+| [**Robot résolveur de labyrinthe**](https://github.com/bamba-gueye/robot-labyrinthe-stm32) | Robot autonome : châssis 3D, carte électronique conçue sous Proteus, câblage et programmation STM32 | STM32 · Proteus · Tinkercad |
+| [**Robot suiveur de ligne**](https://github.com/bamba-gueye/robot-suiveur-ligne-stm32) | Intégration des composants, câblage, programmation STM32 et simulation Proteus | STM32 · Proteus |
+| [**Supervision industrielle (MQTT / API REST)**](https://github.com/bamba-gueye/supervision-industrielle-mqtt-api-rest) | Remontée de données et d'alarmes, échanges entre machines, au service d'une gestion technique centralisée | MQTT · API REST · JavaScript · SQL/MySQL |
+| [**Écran IHM de mesures**](https://github.com/bamba-gueye/ihm-mesures-sql) | Prise de mesures et calculs, enregistrement en base de données | IHM · SQL/MySQL |
+| [**Puissance 4**](https://github.com/bamba-gueye/puissance4-easybuilder) | Jeu développé sur EasyBuilder Pro (IHM) en entreprise (MOTA), à mes débuts en alternance | EasyBuilder Pro · IHM |
 
 ### 🧰 Compétences
 
