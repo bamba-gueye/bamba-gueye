@@ -13,6 +13,14 @@
 
 </div>
 
+<div align="center">
+
+  <a href="https://www.linkedin.com/in/mohamadou-bamba-gueye/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/bambagueye203/"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
+  <a href="mailto:gmohamadoubamba@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
+
+</div>
+
 <!-- ===== GITHUB STATS ===== -->
 
 <div align="center">
