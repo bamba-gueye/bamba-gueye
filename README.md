@@ -1,27 +1,71 @@
-<h1 align="center">Salut, moi c'est Bamba 👋</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/main/dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/main/light.svg" />
+  <img alt="Mohamadou Bamba Gueye — Automatisme et informatique industrielle" src="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/main/light.svg" />
+</picture>
 
-<h3 align="center">Étudiant en BUT GEII · Automatisme & informatique industrielle</h3>
+<!-- ===== GITHUB STATS ===== -->
 
-<p align="center">
-  Alternant technicien industrialisation chez MOTA (Aubagne) · Marseille, France<br/>
-  Objectif : école d'ingénieurs par alternance dès septembre 2027, en automatisme / contrôle-commande.
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohamadou-bamba-gueye/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:gmohamadoubamba@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=bamba-gueye&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=94A3B8&bg_color=0A101F&card_width=500" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=bamba-gueye&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=0891B2&icon_color=7C3AED&text_color=0F172A&bg_color=FFFFFF&card_width=500" alt="Statistiques GitHub de Bamba" />
+  </picture>
 
----
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=bamba-gueye&layout=compact&langs_count=8&hide_border=true&title_color=22D3EE&text_color=94A3B8&bg_color=0A101F&card_width=500" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bamba-gueye&layout=compact&langs_count=8&hide_border=true&title_color=0891B2&text_color=0F172A&bg_color=FFFFFF&card_width=500" alt="Langages les plus utilisés par Bamba" />
+  </picture>
 
-### 🛠️ Ce que je fais
+</div>
 
-- 🤖 **Robotique embarquée** : robots autonomes sur STM32 (suiveur de ligne, résolution de labyrinthe)
-- 🏭 **Informatique industrielle** : IHM, supervision, remontée de données via MQTT et API REST
-- 🔌 **Automatisme** : automates Siemens et Schneider, contrôle-commande, protocoles de communication industrielle
-- 🗄️ **Données** : SQL / MySQL appliqués à la mesure et à la supervision
+<!-- ===== CONTRIBUTION SNAKE ===== -->
 
-### 🚀 Projets
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/output/snake-light.svg" />
+    <img alt="Snake parcourant les contributions GitHub de Bamba" src="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/output/snake-light.svg" />
+  </picture>
+
+</div>
+
+<!-- ===== TECH STACK ===== -->
+
+<h2 align="center">TECH STACK</h2>
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,mysql,matlab" />
+
+  <br/>
+
+  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode" />
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32" />
+  <img src="https://img.shields.io/badge/Siemens_TIA_Portal-009999?style=for-the-badge&logo=siemens&logoColor=white" alt="Siemens TIA Portal" />
+  <img src="https://img.shields.io/badge/CODESYS-00549F?style=for-the-badge&logoColor=white" alt="CODESYS" />
+  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT" />
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/EasyBuilder_Pro-1E6F9F?style=for-the-badge&logoColor=white" alt="EasyBuilder Pro" />
+  <img src="https://img.shields.io/badge/Proteus-1E6F9F?style=for-the-badge&logoColor=white" alt="Proteus" />
+  <img src="https://img.shields.io/badge/Tinkercad-146EB4?style=for-the-badge&logoColor=white" alt="Tinkercad" />
+  <img src="https://img.shields.io/badge/UnityPro-3DCD58?style=for-the-badge&logoColor=white" alt="UnityPro" />
+  <img src="https://img.shields.io/badge/Quartus-0071C5?style=for-the-badge&logoColor=white" alt="Quartus" />
+
+</div>
+
+<br/>
+
+<!-- ===== PROJETS ===== -->
+
+<h2 align="center">PROJETS</h2>
 
 | Projet | Description | Technologies |
 |---|---|---|
@@ -31,40 +75,34 @@
 | [**Écran IHM de mesures**](https://github.com/bamba-gueye/ihm-mesures-sql) | Prise de mesures et calculs, enregistrement en base de données | IHM · SQL/MySQL |
 | [**Puissance 4**](https://github.com/bamba-gueye/puissance4-easybuilder) | Jeu développé sur EasyBuilder Pro (IHM) en entreprise (MOTA), à mes débuts en alternance | EasyBuilder Pro · IHM |
 
-### 🧰 Compétences
+<div align="center">
 
-**Langages**
+  🤖 Robotique embarquée · 🏭 Informatique industrielle · 🔌 Automatisme & contrôle-commande · 🗄️ SQL / MySQL
 
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![VHDL](https://img.shields.io/badge/VHDL-5C2D91?style=flat&logoColor=white)
+  ⚡ Habilitation électrique B0 · B1 · B2 · BR — 🎓 BUT GEII, IUT d'Aix-Marseille (Saint-Jérôme) — 📍 Marseille
 
-**Automatisme & embarqué**
+</div>
 
-![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white)
-![Siemens TIA Portal](https://img.shields.io/badge/TIA%20Portal-009999?style=flat&logo=siemens&logoColor=white)
-![CODESYS](https://img.shields.io/badge/CODESYS-00549F?style=flat&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
-![Proteus](https://img.shields.io/badge/Proteus-1E6F9F?style=flat&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+<br/>
 
-**Logiciels** : EasyBuilder Pro · Siemens TIA Portal · CODESYS · UnityPro · Proteus · Tinkercad · MATLAB · Quartus
+<!-- ===== SOCIAL BADGES ===== -->
 
-**Habilitation électrique** : B0 · B1 · B2 · BR
+<div align="center">
 
-### 📊 Statistiques GitHub
+  <a href="https://www.linkedin.com/in/mohamadou-bamba-gueye/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bamba-gueye&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistiques GitHub"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bamba-gueye&layout=compact&theme=tokyonight&hide_border=true" alt="Langages les plus utilisés"/>
-</p>
+  &nbsp;&nbsp;
 
----
+  <a href="mailto:gmohamadoubamba@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F" alt="Email" />
+  </a>
+
+</div>
+
+<br/>
 
 <p align="center">
-  🎓 BUT GEII — IUT d'Aix-Marseille (Saint-Jérôme) · 📍 Marseille<br/>
-  💬 Français · Anglais intermédiaire · Wolof (langue maternelle)
+  Ouvert aux <b>opportunités d'alternance ingénieur</b> dès septembre 2027, en automatisme et informatique industrielle.
 </p>
