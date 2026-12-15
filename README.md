@@ -4,6 +4,15 @@
   <img alt="Mohamadou Bamba Gueye — Automatisme et informatique industrielle" src="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/main/light.svg" />
 </picture>
 
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Automatisme+%26+contr%C3%B4le-commande;Robotique+STM32;Industrie+4.0+%3A+MQTT+%C2%B7+API+REST+%C2%B7+IHM;Objectif+%3A+%C3%A9cole+d%27ing%C3%A9nieurs+en+alternance+2027" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=0891B2&center=true&vCenter=true&width=760&lines=Automatisme+%26+contr%C3%B4le-commande;Robotique+STM32;Industrie+4.0+%3A+MQTT+%C2%B7+API+REST+%C2%B7+IHM;Objectif+%3A+%C3%A9cole+d%27ing%C3%A9nieurs+en+alternance+2027" alt="Automatisme, robotique STM32, industrie 4.0" />
+  </picture>
+
+</div>
+
 <!-- ===== GITHUB STATS ===== -->
 
 <div align="center">
@@ -16,6 +25,13 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=bamba-gueye&layout=compact&langs_count=8&hide_border=true&title_color=22D3EE&text_color=94A3B8&bg_color=0A101F&card_width=500" />
     <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bamba-gueye&layout=compact&langs_count=8&hide_border=true&title_color=0891B2&text_color=0F172A&bg_color=FFFFFF&card_width=500" alt="Langages les plus utilisés par Bamba" />
+  </picture>
+
+  <br/>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=bamba-gueye&hide_border=true&background=0A101F&stroke=22D3EE&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8&currStreakNum=E2E8F0&sideNums=E2E8F0" />
+    <img src="https://streak-stats.demolab.com?user=bamba-gueye&hide_border=true&background=FFFFFF&stroke=0891B2&ring=0891B2&fire=7C3AED&currStreakLabel=0891B2&sideLabels=0F172A&dates=475569&currStreakNum=0F172A&sideNums=0F172A" alt="Série de contributions de Bamba" />
   </picture>
 
 </div>
@@ -75,6 +91,30 @@
 | [**Écran IHM de mesures**](https://github.com/bamba-gueye/ihm-mesures-sql) | Prise de mesures et calculs, enregistrement en base de données | IHM · SQL/MySQL |
 | [**Puissance 4**](https://github.com/bamba-gueye/puissance4-easybuilder) | Jeu développé sur EasyBuilder Pro (IHM) en entreprise (MOTA), à mes débuts en alternance | EasyBuilder Pro · IHM |
 
+<!-- ===== EN IMAGES ===== -->
+
+<h2 align="center">EN IMAGES</h2>
+
+<div align="center">
+
+  <a href="https://github.com/bamba-gueye/robot-labyrinthe-stm32">
+    <img width="32%" src="https://raw.githubusercontent.com/bamba-gueye/robot-labyrinthe-stm32/main/images/06-chassis-3d-tinkercad.jpg" alt="Châssis 3D du robot labyrinthe sous Tinkercad" />
+  </a>
+  <a href="https://github.com/bamba-gueye/robot-labyrinthe-stm32">
+    <img width="32%" src="https://raw.githubusercontent.com/bamba-gueye/robot-labyrinthe-stm32/main/images/11-carte-gravee-mbg-v1.jpg" alt="Carte électronique MBG V1 gravée" />
+  </a>
+  <a href="https://github.com/bamba-gueye/robot-labyrinthe-stm32">
+    <img width="32%" src="https://raw.githubusercontent.com/bamba-gueye/robot-labyrinthe-stm32/main/images/10-tests-carte-alimentation.jpg" alt="Tests de la carte sur alimentation de laboratoire" />
+  </a>
+
+  <br/>
+
+  <i>Robot labyrinthe ligne : châssis 3D Tinkercad · carte MBG V1 · tests sur alimentation de labo</i>
+
+</div>
+
+<br/>
+
 <div align="center">
 
   🤖 Robotique embarquée · 🏭 Informatique industrielle · 🔌 Automatisme & contrôle-commande · 🗄️ SQL / MySQL
@@ -106,3 +146,14 @@
 <p align="center">
   Ouvert aux <b>opportunités d'alternance ingénieur</b> dès septembre 2027, en automatisme et informatique industrielle.
 </p>
+
+<div align="center">
+
+  <img src="https://komarev.com/ghpvc/?username=bamba-gueye&style=flat-square&color=0891B2&label=Vues+du+profil" alt="Vues du profil" />
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0A101F,50:0891B2,100:7C3AED" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:FFFFFF,50:0891B2,100:7C3AED" alt="" />
+</picture>
