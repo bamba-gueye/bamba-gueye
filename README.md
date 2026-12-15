@@ -4,6 +4,12 @@
   <img alt="Mohamadou Bamba Gueye — Automatisme et informatique industrielle" src="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/main/light.svg" />
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/main/terminal-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/main/terminal-light.svg" />
+  <img alt="Carte terminal animée de Bamba : photo en points et informations système" src="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/main/terminal-light.svg" />
+</picture>
+
 <div align="center">
 
   <picture>
