@@ -20,14 +20,14 @@
 
 </div>
 
-<!-- ===== CONTRIBUTION SNAKE ===== -->
+<!-- ===== ROBOT LABYRINTHE ===== -->
 
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/output/snake-light.svg" />
-    <img alt="Snake parcourant les contributions GitHub de Bamba" src="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/output/snake-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/main/robot-labyrinthe-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/main/robot-labyrinthe.svg" />
+    <img alt="Robot traversant un labyrinthe" src="https://raw.githubusercontent.com/bamba-gueye/bamba-gueye/main/robot-labyrinthe.svg" />
   </picture>
 
 </div>
