@@ -1,132 +1,26 @@
-<svg width="1200" height="280" viewBox="0 0 1200 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Robot traversant un labyrinthe">
+<svg width="1200" height="280" viewBox="0 0 1200 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Robot suivant le tracé d'un labyrinthe ligne">
   <rect width="1200" height="280" rx="18" fill="#FFFFFF"/>
-  <g stroke="#0F172A" stroke-width="7" stroke-linecap="round" fill="none">
-    <path d="M45 22 L119 22"/>
-    <path d="M45 22 L45 80"/>
-    <path d="M119 22 L193 22"/>
-    <path d="M119 22 L119 80"/>
-    <path d="M193 22 L267 22"/>
-    <path d="M193 22 L193 80"/>
-    <path d="M267 22 L341 22"/>
-    <path d="M267 22 L267 80"/>
-    <path d="M341 22 L415 22"/>
-    <path d="M341 22 L341 80"/>
-    <path d="M415 22 L489 22"/>
-    <path d="M415 22 L415 80"/>
-    <path d="M489 22 L563 22"/>
-    <path d="M489 22 L489 80"/>
-    <path d="M563 22 L637 22"/>
-    <path d="M563 22 L563 80"/>
-    <path d="M637 22 L711 22"/>
-    <path d="M637 22 L637 80"/>
-    <path d="M711 22 L785 22"/>
-    <path d="M711 22 L711 80"/>
-    <path d="M785 22 L859 22"/>
-    <path d="M859 22 L933 22"/>
-    <path d="M933 22 L1007 22"/>
-    <path d="M1007 22 L1081 22"/>
-    <path d="M1007 22 L1007 80"/>
-    <path d="M1081 22 L1155 22"/>
-    <path d="M1081 22 L1081 80"/>
-    <path d="M1155 22 L1155 80"/>
-    <path d="M45 80 L119 80"/>
-    <path d="M45 80 L45 138"/>
-    <path d="M119 80 L193 80"/>
-    <path d="M119 80 L119 138"/>
-    <path d="M193 80 L267 80"/>
-    <path d="M193 80 L193 138"/>
-    <path d="M267 80 L341 80"/>
-    <path d="M267 80 L267 138"/>
-    <path d="M341 80 L415 80"/>
-    <path d="M341 80 L341 138"/>
-    <path d="M415 80 L489 80"/>
-    <path d="M415 80 L415 138"/>
-    <path d="M489 80 L563 80"/>
-    <path d="M489 80 L489 138"/>
-    <path d="M563 80 L637 80"/>
-    <path d="M785 80 L785 138"/>
-    <path d="M859 80 L933 80"/>
-    <path d="M859 80 L859 138"/>
-    <path d="M933 80 L933 138"/>
-    <path d="M1007 80 L1081 80"/>
-    <path d="M1007 80 L1007 138"/>
-    <path d="M1081 80 L1155 80"/>
-    <path d="M1081 80 L1081 138"/>
-    <path d="M1155 80 L1155 138"/>
-    <path d="M45 138 L119 138"/>
-    <path d="M45 138 L45 196"/>
-    <path d="M119 138 L193 138"/>
-    <path d="M119 138 L119 196"/>
-    <path d="M193 138 L267 138"/>
-    <path d="M193 138 L193 196"/>
-    <path d="M267 138 L341 138"/>
-    <path d="M267 138 L267 196"/>
-    <path d="M415 138 L489 138"/>
-    <path d="M563 138 L563 196"/>
-    <path d="M637 138 L711 138"/>
-    <path d="M637 138 L637 196"/>
-    <path d="M711 138 L785 138"/>
-    <path d="M711 138 L711 196"/>
-    <path d="M785 138 L859 138"/>
-    <path d="M785 138 L785 196"/>
-    <path d="M859 138 L933 138"/>
-    <path d="M859 138 L859 196"/>
-    <path d="M933 138 L933 196"/>
-    <path d="M1007 138 L1081 138"/>
-    <path d="M1007 138 L1007 196"/>
-    <path d="M1081 138 L1155 138"/>
-    <path d="M1081 138 L1081 196"/>
-    <path d="M1155 138 L1155 196"/>
-    <path d="M45 196 L119 196"/>
-    <path d="M45 254 L119 254"/>
-    <path d="M119 254 L193 254"/>
-    <path d="M193 196 L267 196"/>
-    <path d="M193 254 L267 254"/>
-    <path d="M267 254 L341 254"/>
-    <path d="M341 196 L415 196"/>
-    <path d="M341 196 L341 254"/>
-    <path d="M341 254 L415 254"/>
-    <path d="M415 196 L415 254"/>
-    <path d="M415 254 L489 254"/>
-    <path d="M489 196 L563 196"/>
-    <path d="M489 196 L489 254"/>
-    <path d="M489 254 L563 254"/>
-    <path d="M563 196 L637 196"/>
-    <path d="M563 196 L563 254"/>
-    <path d="M563 254 L637 254"/>
-    <path d="M637 196 L711 196"/>
-    <path d="M637 196 L637 254"/>
-    <path d="M637 254 L711 254"/>
-    <path d="M711 196 L785 196"/>
-    <path d="M711 196 L711 254"/>
-    <path d="M711 254 L785 254"/>
-    <path d="M785 196 L859 196"/>
-    <path d="M785 196 L785 254"/>
-    <path d="M785 254 L859 254"/>
-    <path d="M859 196 L933 196"/>
-    <path d="M859 196 L859 254"/>
-    <path d="M859 254 L933 254"/>
-    <path d="M933 196 L933 254"/>
-    <path d="M933 254 L1007 254"/>
-    <path d="M1007 254 L1081 254"/>
-    <path d="M1081 196 L1155 196"/>
-    <path d="M1081 254 L1155 254"/>
-  </g>
-  <path id="route" d="M15 225 L82 225 L156 225 L230 225 L304 225 L304 167 L378 167 L452 167 L526 167 L526 109 L600 109 L674 109 L748 109 L748 51 L822 51 L896 51 L970 51 L970 109 L970 167 L970 225 L1044 225 L1118 225 L1185 225" fill="none" stroke="#0891B2" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round" opacity="0.85"/>
-  <circle cx="1185" cy="225" r="10" fill="#0891B2"/>
-  <text x="1122" y="207" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#475569">sortie</text>
+  <!-- tracé du labyrinthe ligne : ligne principale et impasses -->
+  <path d="M60 220 L300 220 L300 120 L520 120 L520 200 L740 200 L740 80 L980 80 L980 160 L1128 160 M180 220 L180 150 M300 170 L410 170 M410 120 L410 58 M520 160 L625 160 M640 200 L640 258 M740 140 L845 140 M860 80 L860 140 M980 118 L1062 118 L1062 58" fill="none" stroke="#0F172A" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- départ et cercle d'arrivée -->
+  <circle cx="60" cy="220" r="9" fill="#0891B2"/>
+  <text x="38" y="252" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#475569">départ</text>
+  <circle cx="1152" cy="160" r="17" fill="none" stroke="#DC2626" stroke-width="6"/>
+  <text x="1096" y="200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#475569">arrivée</text>
+  <!-- parcours suivi par le robot -->
+  <path id="route" d="M60 220 L300 220 L300 120 L520 120 L520 200 L740 200 L740 80 L980 80 L980 160 L1128 160" fill="none" stroke="#0891B2" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity="0.9"/>
+  <!-- robot vu du dessus, 5 capteurs CNY70 à l'avant -->
   <g>
-    <rect x="-15" y="-10" width="30" height="20" rx="6" fill="#0891B2"/>
-    <rect x="-9" y="-6" width="12" height="8" rx="3" fill="#7C3AED"/>
-    <circle cx="10" cy="-4" r="2.4" fill="#FFFFFF"/>
-    <circle cx="10" cy="4" r="2.4" fill="#FFFFFF"/>
-    <circle cx="-7" cy="11" r="4" fill="#475569"/>
-    <circle cx="7" cy="11" r="4" fill="#475569"/>
-    <line x1="-4" y1="-10" x2="-8" y2="-17" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="-9" cy="-19" r="3" fill="#7C3AED"/>
+    <rect x="-17" y="-12" width="34" height="24" rx="7" fill="#0891B2"/>
+    <rect x="-11" y="-7" width="14" height="10" rx="3" fill="#7C3AED"/>
+    <circle cx="-8" cy="13" r="4.5" fill="#475569"/>
+    <circle cx="8" cy="13" r="4.5" fill="#475569"/>
+    <g fill="#DC2626">
+      <circle cx="19" cy="-10" r="2.4"/><circle cx="21" cy="-5" r="2.4"/><circle cx="22" cy="0" r="2.4"/><circle cx="21" cy="5" r="2.4"/><circle cx="19" cy="10" r="2.4"/>
+    </g>
     <animateMotion dur="18s" repeatCount="indefinite" rotate="auto" calcMode="paced">
       <mpath href="#route"/>
     </animateMotion>
   </g>
-  <text x="60" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#475569">Mon robot résolveur de labyrinthe — STM32 · Proteus · Tinkercad</text>
+  <text x="60" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#475569">Mon robot labyrinthe ligne — suivi de ligne · 5 capteurs CNY70 · STM32</text>
 </svg>
