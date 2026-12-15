@@ -1,26 +1,23 @@
-<svg width="1200" height="280" viewBox="0 0 1200 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Robot suivant le tracé d'un labyrinthe ligne">
+<svg width="1200" height="280" viewBox="0 0 1200 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Robot suivant le tracé du labyrinthe ligne jusqu'au cercle d'arrivée">
   <rect width="1200" height="280" rx="18" fill="#0A101F"/>
-  <!-- tracé du labyrinthe ligne : ligne principale et impasses -->
-  <path d="M60 220 L300 220 L300 120 L520 120 L520 200 L740 200 L740 80 L980 80 L980 160 L1128 160 M180 220 L180 150 M300 170 L410 170 M410 120 L410 58 M520 160 L625 160 M640 200 L640 258 M740 140 L845 140 M860 80 L860 140 M980 118 L1062 118 L1062 58" fill="none" stroke="#E2E8F0" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- départ et cercle d'arrivée -->
-  <circle cx="60" cy="220" r="9" fill="#22D3EE"/>
-  <text x="38" y="252" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#94A3B8">départ</text>
-  <circle cx="1152" cy="160" r="17" fill="none" stroke="#F87171" stroke-width="6"/>
-  <text x="1096" y="200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#94A3B8">arrivée</text>
-  <!-- parcours suivi par le robot -->
-  <path id="route" d="M60 220 L300 220 L300 120 L520 120 L520 200 L740 200 L740 80 L980 80 L980 160 L1128 160" fill="none" stroke="#22D3EE" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity="0.9"/>
-  <!-- robot vu du dessus, 5 capteurs CNY70 à l'avant -->
+  <path d="M470 228 L1150 228 M1000 228 L1000 118 M1000 118 L720 118 M800 118 L800 66 M560 66 L1100 66 M930 66 L930 100 L985 100 M1100 66 L1100 190 M470 158 L720 158 M720 158 L720 118 M470 228 L470 158 M470 158 L400 158 L400 100 L300 100 L300 58 M300 100 L300 205 M300 160 L185 160 L122 198 M660 66 L660 105 M560 66 L560 100 L620 100" fill="none" stroke="#E2E8F0" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="105" cy="205" r="21" fill="#E2E8F0"/>
+  <text x="52" y="248" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#94A3B8">arrivée</text>
+  <text x="1092" y="256" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#94A3B8">départ</text>
+  <path id="route" d="M1150 228 L1000 228 L1000 118 L720 118 L720 158 L470 158 L400 158 L400 100 L300 100 L300 160 L185 160 L126 196" fill="none" stroke="#22D3EE" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity="0.85"/>
   <g>
-    <rect x="-17" y="-12" width="34" height="24" rx="7" fill="#22D3EE"/>
-    <rect x="-11" y="-7" width="14" height="10" rx="3" fill="#A78BFA"/>
-    <circle cx="-8" cy="13" r="4.5" fill="#94A3B8"/>
-    <circle cx="8" cy="13" r="4.5" fill="#94A3B8"/>
-    <g fill="#F87171">
-      <circle cx="19" cy="-10" r="2.4"/><circle cx="21" cy="-5" r="2.4"/><circle cx="22" cy="0" r="2.4"/><circle cx="21" cy="5" r="2.4"/><circle cx="19" cy="10" r="2.4"/>
+    <rect x="-19" y="-12" width="38" height="24" rx="8" fill="#F1F5F9" stroke="#111827" stroke-width="2"/>
+    <rect x="-13" y="-7" width="15" height="11" rx="2" fill="#22D3EE"/>
+    <circle cx="-8" cy="14" r="6" fill="#111827"/>
+    <circle cx="9" cy="14" r="6" fill="#111827"/>
+    <circle cx="-8" cy="-14" r="6" fill="#111827"/>
+    <circle cx="9" cy="-14" r="6" fill="#111827"/>
+    <g fill="#22D3EE">
+      <circle cx="20" cy="-8" r="2.2"/><circle cx="22" cy="-4" r="2.2"/><circle cx="23" cy="0" r="2.2"/><circle cx="22" cy="4" r="2.2"/><circle cx="20" cy="8" r="2.2"/>
     </g>
-    <animateMotion dur="18s" repeatCount="indefinite" rotate="auto" calcMode="paced">
+    <animateMotion dur="20s" repeatCount="indefinite" rotate="auto" calcMode="paced" keyPoints="0;0.92;1" keyTimes="0;0.92;1">
       <mpath href="#route"/>
     </animateMotion>
   </g>
-  <text x="60" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#94A3B8">Mon robot labyrinthe ligne — suivi de ligne · 5 capteurs CNY70 · STM32</text>
+  <text x="470" y="270" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#94A3B8">D'après la vidéo de test — robot labyrinthe ligne, STM32</text>
 </svg>
