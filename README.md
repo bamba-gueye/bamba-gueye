@@ -76,18 +76,18 @@
 
   <br/><br/>
 
-  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32" />
-  <img src="https://img.shields.io/badge/Siemens_TIA_Portal-009999?style=for-the-badge&logo=siemens&logoColor=white" alt="Siemens TIA Portal" />
-  <img src="https://img.shields.io/badge/CODESYS-00549F?style=for-the-badge&logoColor=white" alt="CODESYS" />
-  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT" />
+  <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html"><img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32" /></a>
+  <a href="https://www.siemens.com/global/en/products/automation/industry-software/automation-software/tia-portal.html"><img src="https://img.shields.io/badge/Siemens_TIA_Portal-009999?style=for-the-badge&logo=siemens&logoColor=white" alt="Siemens TIA Portal" /></a>
+  <a href="https://www.codesys.com/"><img src="https://img.shields.io/badge/CODESYS-00549F?style=for-the-badge&logoColor=white" alt="CODESYS" /></a>
+  <a href="https://mqtt.org/"><img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT" /></a>
 
   <br/>
 
-  <img src="https://img.shields.io/badge/EasyBuilder_Pro-1E6F9F?style=for-the-badge&logoColor=white" alt="EasyBuilder Pro" />
-  <img src="https://img.shields.io/badge/Proteus-1E6F9F?style=for-the-badge&logoColor=white" alt="Proteus" />
-  <img src="https://img.shields.io/badge/Tinkercad-146EB4?style=for-the-badge&logoColor=white" alt="Tinkercad" />
-  <img src="https://img.shields.io/badge/UnityPro-3DCD58?style=for-the-badge&logoColor=white" alt="UnityPro" />
-  <img src="https://img.shields.io/badge/Quartus-0071C5?style=for-the-badge&logoColor=white" alt="Quartus" />
+  <a href="https://www.weintek.com/globalw/Software/EasyBuilderPro.aspx"><img src="https://img.shields.io/badge/EasyBuilder_Pro-1E6F9F?style=for-the-badge&logoColor=white" alt="EasyBuilder Pro" /></a>
+  <a href="https://www.labcenter.com/"><img src="https://img.shields.io/badge/Proteus-1E6F9F?style=for-the-badge&logoColor=white" alt="Proteus" /></a>
+  <a href="https://www.tinkercad.com/"><img src="https://img.shields.io/badge/Tinkercad-146EB4?style=for-the-badge&logoColor=white" alt="Tinkercad" /></a>
+  <a href="https://www.se.com/fr/fr/product-range/2226-ecostruxure-control-expert/"><img src="https://img.shields.io/badge/UnityPro-3DCD58?style=for-the-badge&logoColor=white" alt="UnityPro" /></a>
+  <a href="https://www.intel.com/content/www/us/en/products/details/fpga/development-tools/quartus-prime.html"><img src="https://img.shields.io/badge/Quartus-0071C5?style=for-the-badge&logoColor=white" alt="Quartus" /></a>
 
 </div>
 
