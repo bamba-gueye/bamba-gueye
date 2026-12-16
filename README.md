@@ -68,11 +68,19 @@
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,mysql,matlab" />
+  <a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" alt="C" /></a>
+<a href="https://en.cppreference.com/w/cpp"><img src="https://skillicons.dev/icons?i=cpp" alt="C++" /></a>
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py" alt="Python" /></a>
+<a href="https://developer.mozilla.org/fr/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" /></a>
+<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" /></a>
+<a href="https://www.mathworks.com/products/matlab.html"><img src="https://skillicons.dev/icons?i=matlab" alt="MATLAB" /></a>
 
   <br/>
 
-  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode" />
+  <a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" /></a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" alt="Git" /></a>
+<a href="https://github.com/bamba-gueye"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
+<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" /></a>
 
   <br/><br/>
 
