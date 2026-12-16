@@ -62,7 +62,6 @@
   <br/><br/>
 
   <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html"><img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32" /></a>
-  <a href="https://os.mbed.com/"><img src="https://img.shields.io/badge/Arm_Mbed-0091BD?style=for-the-badge&logo=arm&logoColor=white" alt="Arm Mbed" /></a>
   <a href="https://www.siemens.com/global/en/products/automation/industry-software/automation-software/tia-portal.html"><img src="https://img.shields.io/badge/Siemens_TIA_Portal-009999?style=for-the-badge&logo=siemens&logoColor=white" alt="Siemens TIA Portal" /></a>
   <a href="https://www.codesys.com/"><img src="https://img.shields.io/badge/CODESYS-00549F?style=for-the-badge&logoColor=white" alt="CODESYS" /></a>
   <a href="https://mqtt.org/"><img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT" /></a>
