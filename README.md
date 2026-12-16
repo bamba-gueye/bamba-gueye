@@ -27,29 +27,6 @@
 
 </div>
 
-<!-- ===== GITHUB STATS ===== -->
-
-<div align="center">
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=bamba-gueye&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=94A3B8&bg_color=0A101F&card_width=500" />
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=bamba-gueye&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=0891B2&icon_color=7C3AED&text_color=0F172A&bg_color=FFFFFF&card_width=500" alt="Statistiques GitHub de Bamba" />
-  </picture>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=bamba-gueye&layout=compact&langs_count=8&hide_border=true&title_color=22D3EE&text_color=94A3B8&bg_color=0A101F&card_width=500" />
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bamba-gueye&layout=compact&langs_count=8&hide_border=true&title_color=0891B2&text_color=0F172A&bg_color=FFFFFF&card_width=500" alt="Langages les plus utilisés par Bamba" />
-  </picture>
-
-  <br/>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=bamba-gueye&hide_border=true&background=0A101F&stroke=22D3EE&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8&currStreakNum=E2E8F0&sideNums=E2E8F0" />
-    <img src="https://streak-stats.demolab.com?user=bamba-gueye&hide_border=true&background=FFFFFF&stroke=0891B2&ring=0891B2&fire=7C3AED&currStreakLabel=0891B2&sideLabels=0F172A&dates=475569&currStreakNum=0F172A&sideNums=0F172A" alt="Série de contributions de Bamba" />
-  </picture>
-
-</div>
-
 <!-- ===== ROBOT LABYRINTHE ===== -->
 
 <div align="center">
