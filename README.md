@@ -68,10 +68,10 @@
 
   <br/>
 
-  <a href="https://www.weintek.com/globalw/Software/EasyBuilderPro.aspx"><img src="https://img.shields.io/badge/EasyBuilder_Pro-1E6F9F?style=for-the-badge&logoColor=white" alt="EasyBuilder Pro" /></a>
+  <a href="https://www.weintek.com/Software/EasyBuilder/EasyBuilderPro"><img src="https://img.shields.io/badge/EasyBuilder_Pro-1E6F9F?style=for-the-badge&logoColor=white" alt="EasyBuilder Pro" /></a>
   <a href="https://www.labcenter.com/"><img src="https://img.shields.io/badge/Proteus-1E6F9F?style=for-the-badge&logoColor=white" alt="Proteus" /></a>
   <a href="https://www.tinkercad.com/"><img src="https://img.shields.io/badge/Tinkercad-146EB4?style=for-the-badge&logoColor=white" alt="Tinkercad" /></a>
-  <a href="https://www.se.com/fr/fr/product-range/2226-ecostruxure-control-expert/"><img src="https://img.shields.io/badge/UnityPro-3DCD58?style=for-the-badge&logoColor=white" alt="UnityPro" /></a>
+  <a href="https://www.se.com/fr/fr/product-range/548-ecostruxure-control-expert-unity-pro/"><img src="https://img.shields.io/badge/UnityPro-3DCD58?style=for-the-badge&logoColor=white" alt="UnityPro" /></a>
   <a href="https://www.intel.com/content/www/us/en/products/details/fpga/development-tools/quartus-prime.html"><img src="https://img.shields.io/badge/Quartus-0071C5?style=for-the-badge&logoColor=white" alt="Quartus" /></a>
 
 </div>
@@ -108,7 +108,7 @@
 
   <br/>
 
-  <i>Robot labyrinthe ligne : châssis 3D Tinkercad · carte MBG V1 · tests sur alimentation de labo</i>
+  <i>Robot labyrinthe : châssis 3D Tinkercad · carte MBG V1 · tests sur alimentation de labo</i>
 
 </div>
 
